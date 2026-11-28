@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Player — Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      --bg: #0b111b;
+      --card: #121b2b;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #eef3fa;
+      --muted: #9fb0c7;
+      --accent: #5eead4;
+      --accent-bg: rgba(94, 234, 212, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #132238 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.72;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border: 1px solid rgba(94, 234, 212, 0.35);
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 18px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      color: var(--text);
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .lang-nav a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 22px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      color: var(--accent);
+    }
+    h3 {
+      margin-top: 22px;
+      margin-bottom: 6px;
+      font-size: 16px;
+      color: #ffffff;
+    }
+    p, li {
+      color: #d6e0ee;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 16px;
+    }
+    @media (max-width: 600px) {
+      header, section { padding: 20px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">QUANTUM PLAYER</span>
+      <h1>Privacy Policy / 隐私政策</h1>
+      <p class="meta">
+        Publisher / 开发者：Chris Zhao &nbsp;·&nbsp; Package：<code>ChrisZhao.QuantumPlayer</code> &nbsp;·&nbsp; Last updated / 更新日期：2026-11-28
+      </p>
+      <nav class="lang-nav" aria-label="Language navigation">
+        <a href="#en">English</a>
+        <a href="#zh">简体中文</a>
+        <a href="index.html">All Apps / 全部应用</a>
+      </nav>
+    </header>
+
+    <section id="en" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        <strong>Quantum Player</strong> is a bring-your-own-content (BYOC) media player for Windows and Xbox published by <strong>Chris Zhao</strong>.
+        We respect your privacy: Quantum Player does <strong>not</strong> require user accounts, does <strong>not</strong> display advertisements,
+        does <strong>not</strong> include third-party analytics or tracking SDKs, and does <strong>not</strong> collect, store, sell, or transmit your personal data to any developer-operated server.
+      </p>
+
+      <h3>1. Local Files, Folders, and Removable Storage</h3>
+      <p>
+        When you import local videos, folders, subtitles, or files from USB/removable storage, Quantum Player accesses only the files and folders you explicitly choose.
+        Media metadata, thumbnails, playback progress, and preferences are stored strictly on your local device inside the app's sandboxed storage folder.
+      </p>
+
+      <h3>2. Local Network (SMB / NAS) and User-Provided Stream URLs</h3>
+      <ul>
+        <li>When you connect to a local network share (SMB 2/3 NAS) or open an online media stream (HTTPS, HLS <code>.m3u8</code>, or <code>.m3u</code> playlists), Quantum Player connects directly from your device to the address you entered.</li>
+        <li>SMB usernames and passwords are stored solely in your device's encrypted <strong>Windows Credential Locker (PasswordVault)</strong> and are never shared with the developer or any third party.</li>
+        <li>Quantum Player does not host, bundle, or recommend any third-party media content.</li>
+      </ul>
+
+      <h3>3. Optional Online Subtitle Search (OpenSubtitles)</h3>
+      <p>
+        If you voluntarily use the Pro online subtitle search feature, Quantum Player sends your search query (such as the video title or filename) and your own OpenSubtitles API key directly from your device to the official OpenSubtitles REST API (<code>api.opensubtitles.com</code>) solely to search and download subtitle files.
+        Your OpenSubtitles API key is stored locally in your device's Windows PasswordVault. Please refer to <a href="https://www.opensubtitles.com" target="_blank" rel="noopener noreferrer">OpenSubtitles</a> for their privacy practices.
+      </p>
+
+      <h3>4. Microsoft Store In-App Purchases</h3>
+      <p>
+        Optional Pro upgrades (<code>Quantum Player Pro</code>, Store ID <code>9NC6V2G3P8RB</code>) are processed entirely by the Microsoft Store.
+        The developer does not collect, view, or store your payment information or Microsoft account credentials.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        Quantum Player does not knowingly collect personal information from anyone, including children under 13.
+      </p>
+
+      <h3>6. Changes and Contact</h3>
+      <p>
+        If this policy is updated, the revised version will be posted on this page with an updated date.
+        For privacy questions or support, please open an issue at:
+        <a href="https://github.com/wszctwszct/privacy-policy/issues" target="_blank" rel="noopener noreferrer">github.com/wszctwszct/privacy-policy/issues</a>.
+      </p>
+    </section>
+
+    <section id="zh" lang="zh-CN">
+      <h2>隐私政策（简体中文）</h2>
+      <p>
+        <strong>Quantum Player</strong> 是一款由 <strong>Chris Zhao</strong> 发布的 Windows 与 Xbox 平台本地及自备媒体源（BYOC）播放器。
+        我们高度重视您的隐私：本应用<strong>无需注册登录账号</strong>、<strong>不包含任何广告</strong>、<strong>不集成第三方数据分析或追踪 SDK</strong>，也<strong>不会向开发者服务器收集、存储、出售或上传您的任何个人数据</strong>。
+      </p>
+
+      <h3>1. 本地文件、文件夹与外部存储</h3>
+      <p>
+        当您导入本地视频、文件夹、外挂字幕或 USB / 移动存储设备中的媒体时，应用仅读取您主动选择的内容。
+        视频缩略图缓存、播放进度记录（SQLite）与播放器偏好设置均仅保存在您本机设备的应用沙盒目录中，不会离开您的设备。
+      </p>
+
+      <h3>2. 局域网（SMB / NAS）与用户自定义线上资源</h3>
+      <ul>
+        <li>当您添加局域网共享（SMB 2/3 NAS）或自行输入网络视频地址（HTTPS、HLS <code>.m3u8</code> 或 <code>.m3u</code> 列表）时，应用仅在您的设备与您指定的目标服务器之间建立直连。</li>
+        <li>您输入的 SMB 用户名与密码仅加密保存在本机 <strong>Windows 凭据管理器（PasswordVault）</strong> 中，绝不会发送给开发者或任何无关第三方。</li>
+        <li>本应用不内置、不托管也不提供任何第三方影视片源。</li>
+      </ul>
+
+      <h3>3. 可选的在线字幕搜索（OpenSubtitles）</h3>
+      <p>
+        仅当您主动使用 Pro 版的「在线字幕搜索」功能时，应用才会将您输入的搜索关键词（片名/文件名）与您自行配置的 OpenSubtitles API Key 从本机直接发送至 OpenSubtitles 官方接口（<code>api.opensubtitles.com</code>），仅用于查询并下载合法字幕文件。
+        您的 API Key 同样仅保存在本机 Windows 凭据管理器中。关于该第三方服务的隐私条款，请参阅 <a href="https://www.opensubtitles.com" target="_blank" rel="noopener noreferrer">OpenSubtitles 官网</a>。
+      </p>
+
+      <h3>4. 微软商店应用内购买</h3>
+      <p>
+        Pro 版升级（<code>Quantum Player Pro</code>，Store ID <code>9NC6V2G3P8RB</code>）的交易与授权验证完全由微软商店（Microsoft Store）处理，开发者无法获取或保存您的支付方式与微软账号信息。
+      </p>
+
+      <h3>5. 儿童隐私</h3>
+      <p>
+        本应用不收集任何用户的个人信息（包括未满 13 周岁的儿童）。
+      </p>
+
+      <h3>6. 政策更新与联系方式</h3>
+      <p>
+        如本隐私政策有更新，修订内容将直接发布于本页面并注明更新日期。
+        如有隐私或支持相关问题，请通过公开支持页面联系我们：
+        <a href="https://github.com/wszctwszct/privacy-policy/issues" target="_blank" rel="noopener noreferrer">github.com/wszctwszct/privacy-policy/issues</a>。
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Chris Zhao · Quantum Player
+    </footer>
+  </div>
+</body>
+</html>
